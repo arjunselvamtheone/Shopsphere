@@ -1,0 +1,211 @@
+/* ----------------------------
+   GLOBAL RESET + THEME
+-----------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+:root {
+  --primary: #2e8a56; /* Nature green */
+  --primary-700: #256d45;
+  --primary-50: #e8f5ee;
+  --ink: #1b2a22;
+  --muted: #5b6d62;
+  --border: #dfe7e2;
+  --danger: #d24a4a;
+}
+
+/* ----------------------------
+   NAV (Top bar)
+-----------------------------*/
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  width: 100%;
+  background: var(--primary);
+  color: #fff;
+  padding: 14px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+nav h1 {
+  letter-spacing: 0.18em;
+  font-weight: 700;
+  font-size: 18px;
+}
+nav .links a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 18px;
+  padding-bottom: 3px;
+  border-bottom: 2px solid transparent;
+  font-weight: 600;
+}
+nav .links a.active,
+nav .links a:hover {
+  border-bottom-color: #fff;
+}
+
+/* ----------------------------
+   PAGE + CARDS
+-----------------------------*/
+.page {
+  min-height: 100vh;
+  background: var(--primary-50);
+  padding: 28px;
+}
+.card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+}
+.card h2 {
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+
+/* ----------------------------
+   BUTTONS
+-----------------------------*/
+.btn {
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn.primary {
+  background: var(--primary);
+  color: #fff;
+}
+.btn.primary:hover {
+  background: var(--primary-700);
+}
+.btn.ghost {
+  background: #fff;
+  border: 1px solid var(--border);
+  color: var(--ink);
+}
+.btn.danger {
+  background: var(--danger);
+  color: #fff;
+}
+
+/* ----------------------------
+   TABLE
+-----------------------------*/
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px;
+}
+.table thead th {
+  text-align: left;
+  background: var(--primary);
+  color: #fff;
+  padding: 10px 12px;
+  font-weight: 700;
+}
+.table tbody td {
+  background: #fff;
+  padding: 10px 12px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.table tbody tr td:first-child {
+  border-left: 1px solid var(--border);
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+}
+.table tbody tr td:last-child {
+  border-right: 1px solid var(--border);
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+.table input,
+.table select {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px;
+  background: #fff;
+}
+
+/* ----------------------------
+   FORMS
+-----------------------------*/
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+label {
+  color: var(--ink);
+  font-weight: 600;
+}
+input,
+select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+/* ----------------------------
+   MODAL (Apple-like blur)
+-----------------------------*/
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(4px);
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+  padding: 16px;
+}
+.modal .modal-content {
+  background: #fff;
+  min-width: 360px;
+  max-width: 420px;
+  border-radius: 16px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.15);
+}
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+/* ----------------------------
+   UTILS
+-----------------------------*/
+.stack {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.muted {
+  color: var(--muted);
+}
+.center {
+  text-align: center;
+}
+.space {
+  height: 10px;
+}

@@ -1,0 +1,20 @@
+anydesk
+dev c++
+Free download manager
+chrome
+WhatsApp
+jdk  17 LTS
+vs Code
+Minitool Partiton Wizard
+MySQL workbench,server,shell,router
+nitrosense
+node.js
+notion
+nvidia app,driver
+postman
+python IDLE
+run cat
+spotify
+telegram desktop
+vlc player
+winrar
